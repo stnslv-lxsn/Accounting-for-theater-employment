@@ -1,0 +1,91 @@
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.csproj.AssemblyReference.cache
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.Authorization.resources
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.Properties.Resources.resources
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.csproj.GenerateResource.cache
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.csproj.CoreCompileInputs.cache
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.Form1.resources
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Theater_WinForms.exe.config
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Theater_WinForms.exe
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Theater_WinForms.pdb
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Npgsql.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Buffers.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Collections.Immutable.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Memory.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Text.Json.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Threading.Channels.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.ValueTuple.dll
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\Npgsql.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Buffers.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Collections.Immutable.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Memory.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Text.Json.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Threading.Channels.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\bin\Debug\System.ValueTuple.xml
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_.C32270EC.Up2Date
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.exe
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.pdb
+C:\Users\iku\Desktop\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.FormAdd.resources
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Theater_WinForms.exe.config
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Theater_WinForms.exe
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Theater_WinForms.pdb
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Npgsql.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Buffers.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Collections.Immutable.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Memory.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Text.Json.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Threading.Channels.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.ValueTuple.dll
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\Npgsql.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Buffers.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Collections.Immutable.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Memory.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Text.Json.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Threading.Channels.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\bin\Debug\System.ValueTuple.xml
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.csproj.AssemblyReference.cache
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.exe.config
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.Authorization.resources
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.Form1.resources
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.FormAdd.resources
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.Properties.Resources.resources
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.csproj.GenerateResource.cache
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.csproj.CoreCompileInputs.cache
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_.C32270EC.Up2Date
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.exe
+C:\Users\stnslv\Documents\4 курс\Theater_WinForms\Theater_WinForms\obj\Debug\Theater_WinForms.pdb

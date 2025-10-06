@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2058BDA-36F5-404D-AFA2-675AC7455EFF}|Theater_WinForms\\Theater_WinForms.csproj|c:\\users\\stnslv\\documents\\4 \u043A\u0443\u0440\u0441\\theater_winforms\\theater_winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2058BDA-36F5-404D-AFA2-675AC7455EFF}|Theater_WinForms\\Theater_WinForms.csproj|solutionrelative:theater_winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2058BDA-36F5-404D-AFA2-675AC7455EFF}|Theater_WinForms\\Theater_WinForms.csproj|C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\theater_winforms\\formadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2058BDA-36F5-404D-AFA2-675AC7455EFF}|Theater_WinForms\\Theater_WinForms.csproj|solutionrelative:theater_winforms\\formadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2058BDA-36F5-404D-AFA2-675AC7455EFF}|Theater_WinForms\\Theater_WinForms.csproj|c:\\users\\stnslv\\documents\\4 \u043A\u0443\u0440\u0441\\theater_winforms\\theater_winforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2058BDA-36F5-404D-AFA2-675AC7455EFF}|Theater_WinForms\\Theater_WinForms.csproj|solutionrelative:theater_winforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2058BDA-36F5-404D-AFA2-675AC7455EFF}|Theater_WinForms\\Theater_WinForms.csproj|C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\theater_winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2058BDA-36F5-404D-AFA2-675AC7455EFF}|Theater_WinForms\\Theater_WinForms.csproj|solutionrelative:theater_winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\Theater_WinForms\\Program.cs",
+              "RelativeDocumentMoniker": "Theater_WinForms\\Program.cs",
+              "ToolTip": "C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\Theater_WinForms\\Program.cs",
+              "RelativeToolTip": "Theater_WinForms\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:59:26.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormAdd.cs",
+              "DocumentMoniker": "C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\Theater_WinForms\\FormAdd.cs",
+              "RelativeDocumentMoniker": "Theater_WinForms\\FormAdd.cs",
+              "ToolTip": "C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\Theater_WinForms\\FormAdd.cs",
+              "RelativeToolTip": "Theater_WinForms\\FormAdd.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T11:15:40.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\Theater_WinForms\\Form1.cs",
+              "RelativeDocumentMoniker": "Theater_WinForms\\Form1.cs",
+              "ToolTip": "C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\Theater_WinForms\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Theater_WinForms\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T07:41:00.725Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\Theater_WinForms\\Form1.cs",
+              "RelativeDocumentMoniker": "Theater_WinForms\\Form1.cs",
+              "ToolTip": "C:\\Users\\stnslv\\Documents\\4 \u043A\u0443\u0440\u0441\\Theater_WinForms\\Theater_WinForms\\Form1.cs",
+              "RelativeToolTip": "Theater_WinForms\\Form1.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAxwDUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T06:50:22.051Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
